@@ -304,8 +304,3 @@ B.Tech Computer Science and Engineering (AI & Data Science)
 - Kaggle: [@mani787060](https://www.kaggle.com/mani787060)
 - LinkedIn: [Mani Ratan](https://www.linkedin.com/in/mani-ratan-159963289/)
 
----
-
-## 📄 License
-
-This project is intended for educational and learning purposes. Add a license file to the repository if you want to specify reuse and distribution permissions.
